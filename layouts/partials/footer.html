@@ -1,8 +1,11 @@
 <footer>
   <div class="logos">
     {{ range site.Data.logos }}
+      {{ $style := "" }}
+      {{ with .height }}{{ $style = printf "%sheight:%vpx;" $style . }}{{ end }}
+      {{ with .offset }}{{ $style = printf "%sposition:relative;top:%vpx;" $style . }}{{ end }}
       {{ $item := cond (fileExists (printf "static/%s" .file))
-          (printf `<img src="%s" alt="%s"%s>` (relURL .file) .name (cond (isset . "height") (printf ` style="height:%vpx"` .height) ""))
+          (printf `<img src="%s" alt="%s"%s>` (relURL .file) .name (cond (ne $style "") (printf ` style="%s"` $style) ""))
           (printf `<span class="logo-text">%s</span>` .name) }}
       {{ if .url }}<a href="{{ .url }}">{{ $item | safeHTML }}</a>{{ else }}{{ $item | safeHTML }}{{ end }}
     {{ end }}

@@ -1,6 +1,8 @@
 # Footer logo strip. Put each file in static/img/. If a file is missing,
 # its name is shown as plain text instead, so the site never shows a broken image.
 # Optional height (px) overrides the default 44px, to balance logos visually.
+# Optional offset (px) nudges a logo up (negative) or down, for logos whose
+# visible mark is off-centre in the image.
 - name: MANOLO
   file: img/manolo.png
   url: https://manolo-project.eu/
@@ -17,3 +19,12 @@
 - name: Tau team
   file: img/tau.png
   url: https://team.inria.fr/tau/
+- name: ELLIS Unit Paris
+  file: img/ellis-paris.png
+  height: 30
+  url: https://ellis.eu/research/sites/unit-paris
+- name: DATAIA Institute
+  file: img/dataia.png
+  height: 52
+  offset: -6
+  url: https://www.dataia.eu/
