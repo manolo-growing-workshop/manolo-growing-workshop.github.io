@@ -1,7 +1,7 @@
 {{ $speakers := site.Data.speakers.people }}
 <table class="schedule">
   {{ range site.Data.schedule }}
-  <tr{{ if eq .type "break" }} class="break"{{ end }}>
+  <tr{{ with .type }} class="{{ . }}"{{ end }}>
     <td class="time">{{ .time }}</td>
     <td>
       {{ .session }}

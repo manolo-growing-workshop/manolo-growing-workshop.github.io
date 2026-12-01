@@ -1,4 +1,5 @@
-# Programme. type is "talk", "break" or omitted (other sessions).
+# Programme. type is "talk", "panel", "break" or omitted (other sessions).
+# Talks and panels are shown in a shaded band.
 # For talks, "speaker" is a key in speakers.yaml (omit it for "to be announced"),
 # and "title" is the talk title once known.
 - time: "08:30"
@@ -10,6 +11,7 @@
 - time: "09:15"
   session: Invited talk
   type: talk
+  speaker: mitchell
 - time: "10:00"
   session: Invited talk
   type: talk
@@ -31,12 +33,13 @@
 - time: "14:30"
   session: Invited talk
   type: talk
-  speaker: mitchell
+  speaker: caillon
 - time: "15:15"
   session: Coffee break
   type: break
 - time: "15:45"
   session: Panel and open discussion
+  type: panel
 - time: "16:30"
   session: End
   type: break
