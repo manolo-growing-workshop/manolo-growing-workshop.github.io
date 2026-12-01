@@ -2,7 +2,7 @@
   {{ range site.Data.dates }}
   <tr>
     <th scope="row">{{ .label }}</th>
-    <td>{{ .date }}{{ if .tentative }} <span class="muted">(tentative)</span>{{ end }}</td>
+    <td>{{ with .previous }}<del class="muted">{{ . }}</del> {{ end }}{{ .date }}{{ if .tentative }} <span class="muted">(tentative)</span>{{ end }}</td>
   </tr>
   {{ end }}
 </table>
