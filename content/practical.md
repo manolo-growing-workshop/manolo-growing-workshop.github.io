@@ -9,40 +9,37 @@ title: Practical info
 <figure class="venue-location">
   <iframe
     class="venue-map"
-    title="Map showing the workshop venue at 1 avenue de la Porte de la Chapelle, Paris"
-    src="https://www.openstreetmap.org/export/embed.html?bbox=2.35039%2C48.895184%2C2.36639%2C48.903184&amp;layer=mapnik&amp;marker=48.899184%2C2.35839"
+    title="Map showing the workshop venue at Inria Saclay Centre, Palaiseau"
+    src="https://www.openstreetmap.org/export/embed.html?bbox=2.197772%2C48.710475%2C2.213772%2C48.718475&amp;layer=mapnik&amp;marker=48.714475%2C2.205772"
     width="260"
     height="260"
     loading="lazy">
   </iframe>
   <figcaption>
-    <a href="https://www.openstreetmap.org/?mlat=48.899184&amp;mlon=2.35839#map=16/48.899184/2.35839">OpenStreetMap</a> ·
-    <a href="https://www.google.com/maps/search/?api=1&amp;query=1%20avenue%20de%20la%20Porte%20de%20la%20Chapelle%2C%2075018%20Paris%2C%20France">Google Maps</a> ·
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1%20avenue%20de%20la%20Porte%20de%20la%20Chapelle%2C%2075018%20Paris%2C%20France">Get directions</a>
+    <a href="https://www.openstreetmap.org/?mlat=48.714475&amp;mlon=2.205772#map=16/48.714475/2.205772">OpenStreetMap</a> ·
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=48.714475%2C2.205772">Google Maps</a> ·
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=48.714475%2C2.205772">Get directions</a>
   </figcaption>
 </figure>
 
 **{{< param date >}}**<br>
-[Université Paris 1 Panthéon-Sorbonne (Centre La Chapelle)](https://www.pantheonsorbonne.fr/universite/projets/centre-chapelle)<br>
-1, avenue de la Porte de la Chapelle, 75018 Paris, France.
+[{{< param place >}}]({{< param place_url >}})<br>
+{{< param address >}}
 
-The venue is in the 18th arrondissement, on the Paris site of Campus Condorcet.
+The venue is on the École Polytechnique campus.
 
 </div>
 
 ## Getting there
 
-The following services stop at **Porte de la Chapelle**, near the venue:
+There are two routes to the Alan Turing building:
 
-- **Métro:** line 12.
-- **Tram:** line T3b.
-- **Bus:** line 302.
-
-See the [university's venue information](https://www.pantheonsorbonne.fr/universite/projets/centre-chapelle) for access details.
+- **RER B to Massy-Palaiseau**, then bus **4606** to **Place Marguerite Perey**.
+- **RER B to Lozère**, then walk 25 minutes. This includes around 300 steps.
 
 ## Accessibility
 
-The university describes the building as fully accessible, with adapted circulation routes, teaching rooms, amphitheatres and toilets, including spaces for wheelchair users. If you have specific access requirements for the workshop, please contact {{< contact >}}.
+For questions about step-free access or other accessibility requirements, please contact {{< contact >}}.
 
 ## Format
 
@@ -62,7 +59,7 @@ Lunch and coffee are provided for all registered participants.
 
 ## Hosts
 
-The workshop is hosted by the Inria Tau team and LISN, Université Paris-Saclay, and funded by the European Union through the MANOLO project.
+The workshop is hosted by the Inria TAU team and LISN, Université Paris-Saclay, and funded by the European Union through the MANOLO project.
 
 ## Contact
 

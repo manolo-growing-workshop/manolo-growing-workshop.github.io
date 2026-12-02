@@ -16,7 +16,7 @@
 - name: LISN
   file: img/lisn.svg
   url: https://www.lisn.upsaclay.fr/
-- name: Tau team
+- name: Inria TAU team
   file: img/tau.png
   url: https://team.inria.fr/tau/
 - name: ELLIS Unit Paris

@@ -2,44 +2,44 @@
 # Talks and panels are shown in a shaded band.
 # For talks, "speaker" is a key in speakers.yaml (omit it for "to be announced"),
 # and "title" is the talk title once known.
-- time: "08:30"
+- time: "09:00"
   session: Registration and coffee
   type: break
-- time: "09:00"
+- time: "09:30"
   session: Welcome and introduction
   note: Organizers
-- time: "09:15"
+- time: "09:45"
   session: Invited talk
   type: talk
   speaker: mitchell
-- time: "10:00"
+- time: "10:30"
   session: Invited talk
   type: talk
   speaker: verbockhaven
-- time: "10:45"
+- time: "11:15"
   session: Coffee break
   type: break
-- time: "11:15"
+- time: "11:45"
   session: Invited talk
   type: talk
   speaker: wolinski
-- time: "12:00"
+- time: "12:30"
   session: Lunch and poster session
-- time: "13:45"
+- time: "14:15"
   session: Invited talk
   type: talk
   speaker: maile
   title: Retrieval-centric deep learning
-- time: "14:30"
+- time: "15:00"
   session: Invited talk
   type: talk
   speaker: caillon
-- time: "15:15"
+- time: "15:45"
   session: Coffee break
   type: break
-- time: "15:45"
+- time: "16:15"
   session: Panel and open discussion
   type: panel
-- time: "16:30"
+- time: "17:00"
   session: End
   type: break

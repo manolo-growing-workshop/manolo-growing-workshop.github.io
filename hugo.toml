@@ -10,10 +10,12 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
 
 [params]
   tagline = "How can a neural network keep learning when its architecture changes?"
-  description = "A one-day workshop on growing neural networks and on optimization when the trainable architecture changes during training. Paris, December 2026."
+  description = "A one-day workshop on growing neural networks and on optimization when the trainable architecture changes during training. Paris-Saclay, December 2026."
   date = "7 December 2026"
-  place = "Université Paris 1 Panthéon-Sorbonne (Centre La Chapelle)"
-  address = "1, avenue de la Porte de la Chapelle, 75018 Paris, France."
+  place = "Inria Saclay Centre (Alan Turing building)"
+  place_url = "https://www.inria.fr/en/inria-saclay-centre"
+  address = "1 rue Honoré d’Estienne d’Orves, 91120 Palaiseau, France"
+  venue_note = "Venue updated"
 
   # Google Forms backups while Framaforms is down (see growing_workshop_misc/README.md).
   # Framaforms originals, to switch back to:
