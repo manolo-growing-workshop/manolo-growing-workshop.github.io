@@ -2,7 +2,7 @@
 title: Programme
 ---
 
-Each invited talk is 40 minutes plus 5 minutes of questions. The day closes with a panel and open discussion. Talks will be recorded and made available after the workshop.
+Each invited talk is 35 minutes plus 10 minutes of questions. The day closes with a panel and open discussion. Talks will be recorded and made available after the workshop.
 
 For workshop discussion, [join the Zulip chat]({{< param zulip_url >}}).
 
