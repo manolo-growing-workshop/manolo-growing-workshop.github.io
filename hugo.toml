@@ -16,6 +16,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
   place_url = "https://www.inria.fr/en/inria-saclay-centre"
   address = "1 rue Honoré d’Estienne d’Orves, 91120 Palaiseau, France"
   venue_note = "Venue updated"
+  zulip_url = "https://manolo-growing-workshop.zulipchat.com"
 
   # Google Forms backups while Framaforms is down (see growing_workshop_misc/README.md).
   # Framaforms originals, to switch back to:

@@ -13,6 +13,7 @@
     {{ partial "button.html" (dict "url" site.Params.registration_url "link" "register/" "label" "Register") }}
     {{ partial "button.html" (dict "url" site.Params.submission_url "link" "submit/" "label" "Submit a poster abstract") }}
   </p>
+  <p><a href="{{ site.Params.zulip_url }}">Join the Zulip chat</a></p>
 </section>
 <article class="content">
   {{ .Content }}
