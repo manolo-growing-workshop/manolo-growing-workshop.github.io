@@ -51,6 +51,8 @@ See the [programme]({{< relref "programme" >}}) for the day's schedule.
 
 Registration is **free but required**: places are limited to 50, and catering is provided.
 
+Please bring **ID** to the registration desk on the day of the workshop.
+
 <p class="actions">{{< register >}}</p>
 
 ## Catering
