@@ -2,7 +2,7 @@
 # Talks and panels are shown in a shaded band.
 # For talks, "speaker" is a key in speakers.yaml (omit it for "to be announced"),
 # and "title" is the talk title once known.
-- time: "09:00"
+- time: "08:30"
   session: Registration and coffee
   type: break
 - time: "09:30"
