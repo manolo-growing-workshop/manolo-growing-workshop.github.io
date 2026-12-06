@@ -27,7 +27,7 @@
       {{ if $ready }}
       <p>Redirecting to the {{ $target }}… If nothing happens, <a href="{{ $url }}">open it here</a>.</p>
       {{ else }}
-      <p>{{ with .Params.pending }}{{ . }}{{ else }}This {{ $target }} opens soon.{{ end }} See the <a href="{{ "/" | relURL }}">workshop website</a> for updates.</p>
+      <p>{{ with .Params.pending }}{{ . }}{{ else }}This {{ $target }} opens soon.{{ end }}</p>
       {{ end }}
     </article>
   </main>
