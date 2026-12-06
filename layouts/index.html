@@ -10,8 +10,8 @@
     {{ with site.Params.address }}<span class="venue-address">{{ . }}</span>{{ end }}
   </p>
   <p class="actions">
-    {{ partial "button.html" (dict "url" site.Params.registration_url "link" "register/" "label" "Register") }}
-    {{ partial "button.html" (dict "url" site.Params.submission_url "link" "submit/" "label" "Submit a poster abstract") }}
+    {{/* Always links to /stream/, which redirects to stream_url or says the stream isn't set up yet. */}}
+    {{ partial "button.html" (dict "url" ("stream/" | relURL) "label" "Live Stream") }}
   </p>
   <p><a href="{{ site.Params.zulip_url }}">Join the Zulip chat</a></p>
 </section>
