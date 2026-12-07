@@ -12,6 +12,7 @@
   <p class="actions">
     {{/* Always links to /stream/, which redirects to stream_url or says the stream isn't set up yet. */}}
     {{ partial "button.html" (dict "url" ("stream/" | relURL) "label" "Live Stream") }}
+    {{ partial "button.html" (dict "url" site.Params.questions_url "link" "questions/" "label" "Ask a workshop question") }}
   </p>
   <p><a href="{{ site.Params.zulip_url }}">Join the Zulip chat</a></p>
 </section>

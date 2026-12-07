@@ -24,6 +24,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
   #   submission_url = "https://framaforms.org/poster-abstract-manolo-workshop-on-growing-neural-networks-1791995101"
   registration_url = "https://docs.google.com/forms/d/e/1FAIpQLSe23BjIsfDnK4IB38eS4gsINzf15ehardxTNs_z3rcutE1fyA/viewform"
   submission_url = "https://docs.google.com/forms/d/e/1FAIpQLScOKUBod-sIrzWsF_U5AWAoJeRVzYxZVnoZHjt5iY5riFyNYw/viewform"
+  questions_url = "https://docs.google.com/forms/d/e/1FAIpQLSdHnIjHi71Tp3qQe-6lxP_sIvlJnKGCM0iV4tF_Xv2zTEPP-w/viewform"
 
   # Live stream that /stream/ forwards to. While "#", /stream/ says the stream is not set up yet.
   # When the room exists, set e.g. stream_url = "https://visio.numerique.gouv.fr/<room-id>"
