@@ -27,8 +27,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
   questions_url = "https://docs.google.com/forms/d/e/1FAIpQLSdHnIjHi71Tp3qQe-6lxP_sIvlJnKGCM0iV4tF_Xv2zTEPP-w/viewform"
 
   # Live stream that /stream/ forwards to. While "#", /stream/ says the stream is not set up yet.
-  # When the room exists, set e.g. stream_url = "https://visio.numerique.gouv.fr/<room-id>"
-  stream_url = "#"
+  stream_url = "https://visio.numerique.gouv.fr/jcq-sjam-pnw"
 
   contact = ["manolo-growing-workshop@inria.fr"]
 
