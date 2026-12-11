@@ -19,7 +19,7 @@
   speaker: verbockhaven
   note: "Includes a presentation by Guillaume Charpiat (from 29:06) on developments of Manon's original work within the TAU team."
   video: "https://ptube.lisn.upsaclay.fr/videos/embed/f3MXT4YNfH1wHAX6wXk7NA?title=0&peertubeLink=0"
-  slides: ""
+  slides: "slides/verbockhaven.pdf"
   transcript: "transcripts/verbockhaven.md"
 - session: Invited talk
   speaker: wolinski
