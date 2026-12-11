@@ -2,7 +2,7 @@
 title: Programme
 ---
 
-Each invited talk is 35 minutes plus 10 minutes of questions. The day closes with a panel and open discussion. Talks will be recorded and made available after the workshop.
+Each invited talk is 35 minutes plus 10 minutes of questions. The day closes with a panel and open discussion. Videos of the talks and panel are on the [recordings page]({{< relref "recordings" >}}).
 
 {{< questions >}}
 

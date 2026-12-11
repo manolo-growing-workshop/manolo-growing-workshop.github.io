@@ -59,3 +59,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
     name = "Stream"
     pageRef = "/stream"
     weight = 5
+  [[menus.main]]
+    name = "Recordings"
+    pageRef = "/recordings"
+    weight = 6

@@ -1,0 +1,65 @@
+{{/* Workshop recordings from data/recordings.yaml: an embedded video per session,
+     a link to the slides, and an expandable transcript rendered from assets/
+     (or "coming soon" placeholders). Clicking a transcript paragraph seeks the video
+     there, and the paragraph being played is highlighted (static/js/recordings.js, via
+     PeerTube's embed API, which needs api=1 in the embed URL; added here automatically). */}}
+{{ $speakers := site.Data.speakers.people }}
+<div class="recordings">
+  {{ range site.Data.recordings }}
+  {{ $rec := . }}
+  {{ $person := dict }}
+  {{ with .speaker }}{{ with index (where $speakers "key" .) 0 }}{{ $person = . }}{{ end }}{{ end }}
+  {{ $title := .title }}
+  {{ if and (not $title) .speaker }}{{ with index (where site.Data.schedule "speaker" .speaker) 0 }}{{ $title = .title }}{{ end }}{{ end }}
+  {{/* The section id stays the speaker's name (or the session), so existing #links keep working. */}}
+  {{ $id := .session }}
+  {{ with $person.name }}{{ $id = . }}{{ end }}
+  {{ $heading := $title | default .session }}
+  <section class="recording" id="{{ $id | anchorize }}">
+    <h2>{{ $heading }}</h2>
+    <p class="recording-meta">
+      {{ with $person.name }}<span class="recording-speaker">{{ . }}</span>{{ with $person.affiliation }} <span class="muted">· {{ . }}</span>{{ end }}{{ end }}
+      {{ with .who }}<span class="muted">{{ . }}</span>{{ end }}
+    </p>
+    {{ with .video }}
+    {{ $src := . }}
+    {{ if not (strings.Contains $src "api=1") }}{{ $src = printf "%s%sapi=1" $src (cond (strings.Contains $src "?") "&" "?") }}{{ end }}
+    <div class="video">
+      <iframe title="{{ $heading }}{{ with $person.name }} ({{ . }}){{ end }}" src="{{ $src }}" allow="fullscreen" loading="lazy"
+              sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
+    </div>
+    {{ else }}
+    <div class="video placeholder"><span>Video coming soon</span></div>
+    {{ end }}
+    {{ with .note }}<p class="recording-note">{{ . | markdownify }}</p>{{ end }}
+    {{ $transcript := "" }}
+    {{ with .transcript }}{{ with resources.Get . }}{{ $transcript = .Content }}{{ else }}{{ errorf "recordings: transcript %q not found in assets/" . }}{{ end }}{{ end }}
+    <p class="recording-links">
+      {{ with .slides }}
+        <a class="button" href="{{ if strings.HasPrefix . "http" }}{{ . }}{{ else }}{{ . | relURL }}{{ end }}">Slides</a>
+      {{ else }}{{ if ne .slides false }}
+        <span class="button disabled" title="Not available yet">Slides <small>(coming soon)</small></span>
+      {{ end }}{{ end }}
+      {{ $panel := printf "transcript-%s" ($id | anchorize) }}
+      {{ if $transcript }}
+        <button type="button" class="button transcript-toggle" aria-expanded="false" aria-controls="{{ $panel }}">Transcript</button>
+      {{ else }}
+        <span class="button disabled" title="Not available yet">Transcript <small>(coming soon)</small></span>
+      {{ end }}
+    </p>
+    {{ with $transcript }}
+    {{/* Each transcript paragraph is "[**Speaker**] *mm:ss* text". Split it into the timestamp
+         and a text block (speaker name + words), so the time gets its own column on the right. */}}
+    {{ $html := . | markdownify }}
+    {{ $html = replaceRE `<p><strong>([^<]*)</strong>\s*<em>([^<]*)</em>\s*((?s:.*?))</p>` `<p class="turn"><em>$2</em><span class="words"><strong>$1</strong> $3</span></p>` $html }}
+    {{ $html = replaceRE `<p><em>([^<]*)</em>\s*((?s:.*?))</p>` `<p><em>$1</em><span class="words">$2</span></p>` $html }}
+    <div class="transcript" id="{{ $panel }}" hidden>
+      <div class="transcript-body">{{ $html | safeHTML }}</div>
+    </div>
+    {{ end }}
+  </section>
+  {{ end }}
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@peertube/embed-api@0.2.0/build/player.min.js"
+        integrity="sha384-kXjD2ZvehEWWqnOUcWP1vEk7G0E8CGUftb8mQKPxsHVp523DqKI4FXfWMrnLWFqO" crossorigin="anonymous" defer></script>
+<script src="{{ "js/recordings.js" | relURL }}" defer></script>

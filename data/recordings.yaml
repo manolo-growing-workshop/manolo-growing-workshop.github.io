@@ -1,0 +1,42 @@
+# Workshop recordings, in order, shown on /recordings/.
+# video: PeerTube embed URL (empty = "Video coming soon").
+# speaker: a key in speakers.yaml (optional); "who" is free text for other sessions.
+# Talk titles come from schedule.yaml (matched by speaker); "title" here overrides that.
+# note: optional extra line shown under the title (Markdown allowed).
+# slides: link or site path to the slides (empty = "coming soon"; false = not applicable, hidden).
+# transcript: Markdown file under assets/, shown as an expandable section under the video (empty = "coming soon").
+- session: Welcome and introduction
+  who: Organizers
+  video: "https://ptube.lisn.upsaclay.fr/videos/embed/mnVhddjSnQTyFhRtKZehir?title=0&peertubeLink=0"
+  slides: "slides/welcome.pdf"
+  transcript: "transcripts/welcome.md"
+- session: Invited talk
+  speaker: mitchell
+  video: "https://ptube.lisn.upsaclay.fr/videos/embed/5gbmWw15bu67avnMeaxpaA?title=0&peertubeLink=0"
+  slides: "slides/mitchell.pdf"
+  transcript: "transcripts/mitchell.md"
+- session: Invited talk
+  speaker: verbockhaven
+  note: "Includes a presentation by Guillaume Charpiat (from 29:06) on developments of Manon's original work within the TAU team."
+  video: "https://ptube.lisn.upsaclay.fr/videos/embed/f3MXT4YNfH1wHAX6wXk7NA?title=0&peertubeLink=0"
+  slides: ""
+  transcript: "transcripts/verbockhaven.md"
+- session: Invited talk
+  speaker: wolinski
+  video: "https://ptube.lisn.upsaclay.fr/videos/embed/gn4LKSu3tXjrqttoGJSAFC?title=0&peertubeLink=0"
+  slides: "slides/wolinski.pdf"
+  transcript: "transcripts/wolinski.md"
+- session: Invited talk
+  speaker: maile
+  video: "https://ptube.lisn.upsaclay.fr/videos/embed/1VgyKmV7mxdJKQqDCvzduZ?title=0&peertubeLink=0"
+  slides: "slides/maile.pdf"
+  transcript: "transcripts/maile.md"
+- session: Invited talk
+  speaker: caillon
+  video: "https://ptube.lisn.upsaclay.fr/videos/embed/71pjZssWSGTLtbKk5ycMDk?title=0&peertubeLink=0"
+  slides: "slides/caillon.pdf"
+  transcript: "transcripts/caillon.md"
+- session: Panel and open discussion
+  video: "https://ptube.lisn.upsaclay.fr/videos/embed/pW6XCR8VrBrVXVDgk15KLy?title=0&peertubeLink=0"
+  slides: false
+  transcript: "transcripts/panel.md"
