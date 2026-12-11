@@ -1,5 +1,5 @@
 ---
 title: Register
-layout: redirect
-form: registration_url
+layout: ended
+noindex: true
 ---

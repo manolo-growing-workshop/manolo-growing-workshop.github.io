@@ -1,0 +1,8 @@
+{{/* Short links shared before the workshop (/stream/, /register/, /submit/, /questions/, /ask/) used to
+     forward to forms or the live stream. Now that the workshop is over they show this notice instead. */}}
+{{ define "main" }}
+<article class="content">
+  <h1>{{ .Title }}</h1>
+  <p>The workshop took place on {{ site.Params.date }}. Videos of the talks and the panel discussion are on the <a href="{{ relref . "/recordings" }}">recordings page</a>.</p>
+</article>
+{{ end }}

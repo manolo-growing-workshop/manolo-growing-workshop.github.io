@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
   <meta name="description" content="{{ site.Params.description }}">
+  {{ if .Params.noindex }}<meta name="robots" content="noindex">{{ end }}
   <link rel="icon" href="{{ "img/favicon.png" | relURL }}">
   <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
   {{ if hugo.IsProduction }}{{ with site.Params.goatcounter }}

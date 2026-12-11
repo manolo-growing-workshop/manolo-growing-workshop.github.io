@@ -43,17 +43,9 @@ For questions about step-free access or other accessibility requirements, please
 
 ## Format
 
-A full day, in person. Talks will be recorded and made available after the workshop.
+A full day, in person. Videos of the talks and the panel are on the [recordings page]({{< relref "recordings" >}}).
 
 See the [programme]({{< relref "programme" >}}) for the day's schedule.
-
-## Registration
-
-Registration is **free but required**: places are limited to 50, and catering is provided.
-
-Please bring **ID** to the registration desk on the day of the workshop.
-
-<p class="actions">{{< register >}}</p>
 
 ## Catering
 

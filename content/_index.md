@@ -26,15 +26,11 @@ These methods share one unresolved problem: **once the trainable structure chang
 
 ## Why this workshop
 
-This line of work is split across the growth, sparse-training, continual-learning, reinforcement-learning and optimization communities. Each uses its own vocabulary, baselines and evaluation practices, and there is little direct collaboration between them. This one-day workshop brings these groups into one room to build a shared understanding of the problem before the field fragments further into method-specific benchmarks.
+This line of work is split across the growth, sparse-training, continual-learning, reinforcement-learning and optimization communities. Each uses its own vocabulary, baselines and evaluation practices, and there is little direct collaboration between them. This one-day workshop brought these groups into one room to build a shared understanding of the problem before the field fragments further into method-specific benchmarks.
 
 It is also a deliberately frugal research direction, in line with the goals of the MANOLO project: progress comes from algorithmic insight rather than compute budget, which makes the area accessible to smaller labs priced out of large-scale deep learning.
 
-The day features five invited talks, a poster session over lunch, and a closing panel discussion. See the [programme]({{< relref "programme" >}}) and the [call for posters]({{< relref "call-for-posters" >}}).
-
-## Important dates
-
-{{< dates >}}
+The day featured five invited talks, a poster session over lunch, and a closing panel discussion. See the [programme]({{< relref "programme" >}}), the [recordings]({{< relref "recordings" >}}) and the [call for posters]({{< relref "call-for-posters" >}}).
 
 ## Invited speakers
 

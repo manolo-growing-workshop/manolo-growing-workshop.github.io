@@ -6,15 +6,11 @@
   {{ with site.Params.date_note }}<p class="note">({{ . }})</p>{{ end }}
   <p class="where">
     <a href="{{ relref . "/practical" }}">{{ site.Params.place }}</a>
-    {{ with site.Params.venue_note }}<strong class="venue-note">{{ . }}</strong>{{ end }}
     {{ with site.Params.address }}<span class="venue-address">{{ . }}</span>{{ end }}
   </p>
   <p class="actions">
-    {{/* Always links to /stream/, which redirects to stream_url or says the stream isn't set up yet. */}}
-    {{ partial "button.html" (dict "url" ("stream/" | relURL) "label" "Live Stream") }}
-    {{ partial "button.html" (dict "url" site.Params.questions_url "link" "questions/" "label" "Ask a workshop question") }}
+    {{ partial "button.html" (dict "url" (relref . "/recordings") "label" "Watch the recordings") }}
   </p>
-  <p><a href="{{ site.Params.zulip_url }}">Join the Zulip chat</a></p>
 </section>
 <article class="content">
   {{ .Content }}

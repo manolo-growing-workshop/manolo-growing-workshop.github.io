@@ -95,23 +95,6 @@ a:hover { text-decoration-thickness: 2px; }
   justify-items: center;
   margin: 4px 0 0;
 }
-.hero .venue-note {
-  padding: 0 0.45rem;
-  border-radius: 4px;
-  background: #fce8e7;
-  color: #9c2020;
-  font-size: 0.875rem;
-}
-@media (min-width: 640px) {
-  .hero .where {
-    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-    align-items: center;
-    column-gap: 0.35rem;
-  }
-  .hero .where > a { grid-column: 2; }
-  .hero .venue-note { grid-column: 3; justify-self: start; }
-  .hero .venue-address { grid-column: 1 / -1; }
-}
 .hero .actions { margin-top: 28px; }
 
 /* Buttons */

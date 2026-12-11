@@ -15,19 +15,6 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
   place = "Inria Saclay Centre (Alan Turing building)"
   place_url = "https://www.inria.fr/en/inria-saclay-centre"
   address = "1 rue Honoré d’Estienne d’Orves, 91120 Palaiseau, France"
-  venue_note = "Venue updated"
-  zulip_url = "https://manolo-growing-workshop.zulipchat.com"
-
-  # Google Forms backups while Framaforms is down (see growing_workshop_misc/README.md).
-  # Framaforms originals, to switch back to:
-  #   registration_url = "https://framaforms.org/registration-manolo-workshop-on-growing-neural-networks-1791993366"
-  #   submission_url = "https://framaforms.org/poster-abstract-manolo-workshop-on-growing-neural-networks-1791995101"
-  registration_url = "https://docs.google.com/forms/d/e/1FAIpQLSe23BjIsfDnK4IB38eS4gsINzf15ehardxTNs_z3rcutE1fyA/viewform"
-  submission_url = "https://docs.google.com/forms/d/e/1FAIpQLScOKUBod-sIrzWsF_U5AWAoJeRVzYxZVnoZHjt5iY5riFyNYw/viewform"
-  questions_url = "https://docs.google.com/forms/d/e/1FAIpQLSdHnIjHi71Tp3qQe-6lxP_sIvlJnKGCM0iV4tF_Xv2zTEPP-w/viewform"
-
-  # Live stream that /stream/ forwards to. While "#", /stream/ says the stream is not set up yet.
-  stream_url = "https://visio.numerique.gouv.fr/jcq-sjam-pnw"
 
   contact = ["manolo-growing-workshop@inria.fr"]
 
@@ -44,22 +31,18 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
     pageRef = "/"
     weight = 1
   [[menus.main]]
+    name = "Recordings"
+    pageRef = "/recordings"
+    weight = 2
+  [[menus.main]]
     name = "Programme"
     pageRef = "/programme"
-    weight = 2
+    weight = 3
   [[menus.main]]
     name = "Call for posters"
     pageRef = "/call-for-posters"
-    weight = 3
+    weight = 4
   [[menus.main]]
     name = "Practical info"
     pageRef = "/practical"
-    weight = 4
-  [[menus.main]]
-    name = "Stream"
-    pageRef = "/stream"
     weight = 5
-  [[menus.main]]
-    name = "Recordings"
-    pageRef = "/recordings"
-    weight = 6

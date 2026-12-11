@@ -2,11 +2,13 @@
 title: Call for posters
 ---
 
-We invite abstracts for poster presentation on any topic within the scope below. The workshop is **non-archival**: work in progress, negative results, and work already published or under review elsewhere are all welcome. Abstracts are reviewed for fit with the workshop only. Students and early-career researchers are particularly encouraged to submit.
+The call for posters is closed. Posters were presented during the lunch break on {{< param date >}}.
+
+We invited abstracts for poster presentation on any topic within the scope below. The workshop was **non-archival**: work in progress, negative results, and work already published or under review elsewhere were all welcome. Abstracts were reviewed for fit with the workshop only. Students and early-career researchers were particularly encouraged to submit.
 
 ## Scope
 
-In scope is any work that studies what happens to optimization when the trainable architecture or sparse topology changes during training. Examples include:
+In scope was any work that studies what happens to optimization when the trainable architecture or sparse topology changes during training. Examples include:
 
 - Growing neurons, layers or whole blocks during training
 - Stacking and progressive scaling of transformers
@@ -22,12 +24,6 @@ Out of scope:
 
 ## Format
 
-- **Submission:** an abstract of up to 300 words. For previously published work, you may instead submit the paper itself as a PDF (no page limit).
+- **Submission:** an abstract of up to 300 words. For previously published work, the paper itself could be submitted instead as a PDF (no page limit).
 - **Poster:** A0, portrait orientation.
-- Posters are presented during the lunch and poster session.
-
-## Important dates
-
-{{< dates >}}
-
-<p class="actions">{{< submit >}}</p>
+- Posters were presented during the lunch and poster session.
